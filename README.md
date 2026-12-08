@@ -33,9 +33,11 @@ The **Personality** and **Scenario** fields open with Markdown preview on by def
 
 ## Bundled dependencies
 
-`vendor/beautify*.js`: js-beautify **1.15.4**, MIT licensed. The original license is included in `vendor/LICENSE`. No CDN is used at runtime.
-
-`vendor/codemirror/`: CodeMirror **5.65.21**, MIT licensed, with HTML/XML, CSS, and JavaScript modes. Its license is included in `vendor/codemirror/LICENSE`. All editor assets are bundled locally.
+- `vendor/beautify*.js`: js-beautify **1.15.4** (MIT, `vendor/LICENSE`).
+- `vendor/codemirror/`: CodeMirror **5.65.21** (MIT, `vendor/codemirror/LICENSE`).
+- `vendor/marked.js`: Marked **18.2.1** (MIT, `vendor/marked-LICENSE`).
+- `vendor/purify.min.js`: DOMPurify **3.4.18** (Apache-2.0 / MPL-2.0, `vendor/dompurify-LICENSE*`).
+- `vendor/turndown.js` & `vendor/turndown-plugin-gfm.js`: Turndown **7.2.5** & turndown-plugin-gfm **1.0.2** (MIT, `vendor/turndown*LICENSE`).
 
 ## Disclaimer 
 Extension heavily assisted by GPT Sol 6.1, I do not take credit. Icon image generated on Tensor.art 
