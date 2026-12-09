@@ -5,7 +5,14 @@ the edit character source code editor sucks. i complained and they did nothing a
 ![demo image](https://file.garden/aWyedZylm2AE_XoC/SourceCodeHelperNEW.png)
 ![demo image2](https://file.garden/aWyedZylm2AE_XoC/SourceCodeHelper2.png)
 
-## Install in Chrome
+## Installation
+
+### Web Store Installation
+1. Install the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/kojanolagdnbnpallcgjkenkjacfgpmg) or [Firefox Add-on Store](https://addons.mozilla.org/en-US/firefox/addon/puppy-s-jai-sourcecode-helper/).
+2. Pin the extension to your 'Quick Access'
+> Please note: The Chrome Extension is marked as 'Mature' to comply with Chrome Store guidelines. You must have an adult/mature Google account to view/access the Chrome Extension.
+
+## Manual Installation in Chrome
 
 1. Download the repo zip and extract it into a folder.
 2. Open `chrome://extensions`.
